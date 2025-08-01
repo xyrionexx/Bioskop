@@ -1,0 +1,231 @@
+.login{
+    width: 100vw;
+    height: 100vh;
+    background-image:url("./illustration-anime-character-rain.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.leftContent{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    width: 50vw;
+    height: 100%;
+    padding: 0px 9vw 0px 9vw;
+}
+
+.leftContent img{
+    width: 30vw;
+    height: 60vh;
+}
+
+.loginFrom{
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    width: 80vw;
+    height: 70vh;
+    background-color: rgba(0, 0, 0, 0.514);
+    backdrop-filter: blur(15px);
+    border-radius: 100px;
+}
+
+
+.rightContent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50vw;
+    height: 75vh;
+    margin-right: 10vw;
+}
+
+.rightContent h2{
+    font-size: 2vw;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input input {
+    border: none;
+    font-size: 0.8vw;
+    margin: 10px 0px 10px 0px;
+    width: 20vw;
+    height: 4vh;
+    border-radius: 10px;
+    padding-left: 15px;
+}
+
+.input button {
+    display: flex;
+    justify-content: end;
+}
+
+.forgotPassword {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    width: 20vw;
+}
+
+.forgotPassword button{
+   border: none;
+   background: none;
+   color: rgba(240, 248, 255, 0.452);
+   font-size: 0.7vw;
+   margin: 5px 0px 5px 0px;
+}
+
+.sumbit {
+    height: 6vw;
+    display: flex;
+    align-items: end;
+}
+
+.sumbit button{
+    border: none;
+    background-color: rgb(71, 11, 118) ;
+    border-radius: 20px;
+    width: 20.5vw;
+    height: 4.5vh;
+    font-size: 0.9vw;
+    margin-bottom: 10px;
+}
+
+
+.line{
+    /* width: 20vw; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.line h1{
+    color:   #ffffff7c;
+    overflow: hidden;
+    text-align: center;
+    width: 20vw;
+    font-size: 0.8vw;
+    text-align: center;
+}
+  
+.line h1::before,
+.line h1::after {
+    background-color: #ffffff7c;
+    content: "";
+    display: inline-block;
+    height: 1px;
+    position: relative;
+    vertical-align: middle;
+    width: 20%;
+}
+
+.line h1::before {
+    right: 0.5em;
+    margin-left: -1%;
+}
+
+.line h1 ::after {
+    left: 0.5em;
+    margin-right: -30%;
+}
+
+.sosialMedia{
+    display: flex;
+    justify-content: center;
+    width: 20vw;
+    height: 8vh;
+}
+
+.google{
+    width: 5vw;
+    background-color: transparent;
+    margin: 0px 10px 0px 10px;
+}
+
+.google button{
+    background-color: white;
+    width: 5vw;
+    height: 6vh;
+    border-radius: 10px;
+
+}
+
+.google img{
+    width: 3vw;
+    height: 5vh;
+}
+
+.apple{
+    width: 5vw;
+    background-color: transparent;
+    margin: 0px 10px 0px 10px;
+}
+
+.apple button{
+    background-color: white;
+    width: 5vw;
+    height: 6vh;
+    border-radius: 10px;
+
+}
+
+.apple img{
+    width: 3vw;
+    height: 5vh;
+}
+
+.facebook{
+    width: 5vw;
+    background-color: transparent;
+    margin: 0px 10px 0px 10px;
+}
+
+.facebook button{
+    background-color: white;
+    width: 5vw;
+    height: 6vh;
+    border-radius: 10px;
+
+}
+
+.facebook img{
+    width: 3vw;
+    height: 5vh;
+}
+
+.createAccount{
+    display: flex;
+    justify-content: center;
+
+}
+
+.createAccount button{
+    display: flex;
+    background-color: transparent;
+    border: none;
+    color: #ffffffa4;
+    font-size:0.8vw;
+}
+
+.createAccount span{
+    color: #ffffff;
+    padding-left: 5px;
+}
+
+
+
+
+

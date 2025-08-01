@@ -1,0 +1,35 @@
+.navbar{
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100vw;
+    height: 7vh;
+}
+
+.list ul{
+    display: flex;
+    list-style: none;
+    margin-left: 6vw;
+}
+
+.list ul li{
+}
+
+.list ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 1vw;
+    margin-right: 20px;
+    font-weight: 500;
+}
+
+.user{
+    /* margin: 40px 0px 20px 0px; */
+    margin-right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 1000px;
+    background-color: aqua;
+}

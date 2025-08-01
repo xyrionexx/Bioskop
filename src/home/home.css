@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    color: #ffffff;
+    background: #000000;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans",
+      "Helvetica Neue", sans-serif;
+  }
+  
+  .home {
+    overflow-x: hidden;
+    width: 100%;
+  }
+  
+  .hero-section {
+    background-image: url("./anime.jpg"); /* Use your actual image path */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+  }
+  
+  .content-wrapper {
+    padding: 0 6vw;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  
+  .title {
+    margin-bottom: 1rem;
+  }
+  
+  .title h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  
+  .desc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2vw;
+    text-transform: capitalize;
+    font-size: clamp(0.875rem, 1.2vw, 1.25rem);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+  }
+  
+  .publisher span {
+    color: rgb(194, 143, 252);
+  }
+  
+  .valueFilm {
+    color: rgb(50, 222, 101);
+  }
+  
+  .filmButton {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .play button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background-color: rgb(191, 9, 191);
+    width: clamp(120px, 15vw, 150px);
+    height: clamp(40px, 5vh, 50px);
+    border-radius: 100px;
+    font-size: clamp(1rem, 1.5vw, 1.5rem);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .play button:hover {
+    transform: scale(1.05);
+    background-color: rgb(210, 20, 210);
+  }
+  
+  .plus button {
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: clamp(40px, 5vh, 50px);
+    height: clamp(40px, 5vh, 50px);
+    color: rgba(255, 255, 255, 0.8);
+    border-radius: 100px;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .plus button:hover {
+    border-color: white;
+    color: white;
+  }
+  
+  .film {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    box-shadow: 0 -100px 150px rgba(0, 0, 0, 0.929);
+    padding: 2rem 0;
+  }
+  
+  .film-header {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  .film h2 {
+    text-transform: uppercase;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    margin-bottom: 1rem;
+  }
+  
+  .search {
+    margin-bottom: 2rem;
+  }
+  
+  .search input {
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.447);
+    border-radius: 100px;
+    width: 100%;
+    max-width: 500px;
+    height: 40px;
+    padding: 0 20px;
+    color: white;
+    font-size: 1rem;
+  }
+  
+  .search input:focus {
+    outline: none;
+    border-color: rgb(194, 143, 252);
+  }
+  
+  .bookmark {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    overflow-y: auto;
+  }
+  
+  .image-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+  
+  .image-container:hover {
+    transform: translateY(-5px);
+  }
+  
+  .film-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  /* Media Queries */
+  @media (max-width: 768px) {
+    .content-wrapper {
+      padding: 0 4vw;
+    }
+  
+    .desc {
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+  
+    .bookmark {
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .hero-section {
+      justify-content: flex-end;
+      padding-bottom: 15%;
+    }
+  
+    .title h1 {
+      font-size: 2rem;
+    }
+  
+    .bookmark {
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 1rem;
+    }
+  
+    .film-header {
+      padding: 0 1rem;
+    }
+  
+    .film h2 {
+      text-align: center;
+    }
+  
+    .search input {
+      height: 35px;
+    }
+  }
+  
